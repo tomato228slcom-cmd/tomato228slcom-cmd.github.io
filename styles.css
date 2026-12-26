@@ -117,8 +117,8 @@ address{font-style:normal}
 }
 .hero-media img{
   border-radius:var(--radius);box-shadow:var(--shadow);
-  aspect-ratio:4/5;object-fit:cover;width:100%;
-  background:linear-gradient(135deg,#e6f2f0,#dbeafe);
+  aspect-ratio:1/1;object-fit:cover;width:100%;
+  background:#fff;
 }
 
 /* ---------- Sections ---------- */
@@ -155,7 +155,7 @@ address{font-style:normal}
   padding:22px;
 }
 .card h3{margin:0 0 8px;font-size:1.02rem}
-.price{margin:0;font-weight:700;color:var(--accent);font-size:1.15rem}
+.price{margin:0;font-weight:700;color:var(--accent);font-size:1.05rem}
 
 /* ---------- Checklist ---------- */
 .checklist{display:grid;gap:12px;margin-top:20px}
@@ -243,7 +243,7 @@ address{font-style:normal}
 /* ---------- Responsive ---------- */
 @media (max-width:960px){
   .hero-grid,.about-grid,.contacts-grid{grid-template-columns:1fr;gap:32px}
-  .hero-media{max-width:420px}
+  .hero-media{max-width:420px;margin:0 auto}
   .footer-grid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:820px){
